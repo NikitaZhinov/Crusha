@@ -1,8 +1,8 @@
 class Int {
 	ctor(#int);
 
-	static Int operator+(let l: Int, let r: Int);
-	static Int operator-(let l: Int, let r: Int);
-	static Int operator*(let l: Int, let r: Int);
-	static Int operator/(let l: Int, let r: Int);
+	static operator+(let l: Int, let r: Int) -> Int;
+	static operator-(let l: Int, let r: Int) -> Int;
+	static operator*(let l: Int, let r: Int) -> Int;
+	static operator/(let l: Int, let r: Int) -> Int;
 }
