@@ -1,13 +1,6 @@
-module;
-
-#include <string_view>
-#include <unordered_map>
-#include <string>
-#include <stdexcept>
-#include <sstream>
-#include <memory>
-
 export module options;
+
+import std;
 
 namespace options {
     struct Option final {

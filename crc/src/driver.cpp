@@ -11,8 +11,8 @@ yy::parser::token_type Driver::yylex(yy::parser::semantic_type* yylval) {
         case yy::parser::token_type::LITERAL_FLOAT:
         case yy::parser::token_type::LITERAL_STRING:
         case yy::parser::token_type::LITERAL_CHAR:
-        case yy::parser::token_type::COMMENT:
-        case yy::parser::token_type::COMMENT_BLOCK:
+            // case yy::parser::token_type::COMMENT:
+            // case yy::parser::token_type::COMMENT_BLOCK:
             yylval->emplace<std::string>(plex_->YYText());
             break;
         default:

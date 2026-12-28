@@ -1,11 +1,7 @@
-#include <print>
-#include <string_view>
-#include <stdexcept>
-#include <fstream>
-
 #include "lexer.hpp"
 #include "driver.hpp"
 
+import std;
 import options;
 
 int yyFlexLexer::yywrap() {
@@ -17,7 +13,7 @@ static void printOptionError(const std::string_view& text, const char* arg) {
 }
 
 static void optionError(options::ErrorPos error_pos, const char* argv[]) {
-    const char* arg = argv[error_pos.pos];
+    auto arg = argv[error_pos.pos];
 
     switch (error_pos.error) {
         case options::EmptyOption:
@@ -76,7 +72,7 @@ int main(int argc, const char* argv[]) {
             }
         }
     } catch (const std::exception& ex) {
-        std::println("Error: ", ex.what());
+        std::println("Error: {}", ex.what());
         return 2;
     }
 }
