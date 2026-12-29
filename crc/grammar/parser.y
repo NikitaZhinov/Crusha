@@ -359,7 +359,7 @@ create_operator_expration :
     | KW_OPERATOR LP RP LP function_variable_expration RP LEFT_ARROW KW_REF NAME scope                     { $$ = ast::makeClassOperator(ast::ClassOperatorKind::OP_CALL, $5, $9, $10, false, true); }
     | KW_STATIC KW_OPERATOR LP RP LP function_variable_expration RP scope                                  { $$ = ast::makeClassOperator(ast::ClassOperatorKind::OP_CALL, $6, "void", $8, true); }
     | KW_STATIC KW_OPERATOR LP RP LP function_variable_expration RP LEFT_ARROW NAME scope                  { $$ = ast::makeClassOperator(ast::ClassOperatorKind::OP_CALL, $6, $9, $10, true); }
-    | KW_STATIC KW_OPERATOR LP RP LP function_variable_expration RP LEFT_ARROW KW_REF NAME scope           { $$ = ast::makeClassOperator(ast::ClassOperatorKind::OP_CALL, $6, $10, $11, true, false); }
+    | KW_STATIC KW_OPERATOR LP RP LP function_variable_expration RP LEFT_ARROW KW_REF NAME scope           { $$ = ast::makeClassOperator(ast::ClassOperatorKind::OP_CALL, $6, $10, $11, true, true); }
     | KW_OPERATOR LS RS LP function_variable_expration RP scope                                            { $$ = ast::makeClassOperator(ast::ClassOperatorKind::OP_INDEX, $5, "void", $7); }
     | KW_OPERATOR LS RS LP function_variable_expration RP LEFT_ARROW NAME scope                            { $$ = ast::makeClassOperator(ast::ClassOperatorKind::OP_INDEX, $5, $8, $9); }
     | KW_OPERATOR LS RS LP function_variable_expration RP LEFT_ARROW KW_REF NAME scope                     { $$ = ast::makeClassOperator(ast::ClassOperatorKind::OP_INDEX, $5, $9, $10, false, true); }
