@@ -50,6 +50,8 @@
     KW_STATIC                 "static"
     KW_OVERRIDE               "override"
     KW_VIRTUAL                "virtual"
+    KW_TRUE                   "true"
+    KW_FALSE                  "false"
 
     PLUS                      "+"
     MINUS                     "-"

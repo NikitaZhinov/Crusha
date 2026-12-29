@@ -46,6 +46,8 @@ CHAR            \'([^'\\]|\\[A-Za-z0-9])\'
 "for"                     return processKWFor(yyleng);
 "while"                   return processKWWhile(yyleng);
 "null"                    return processKWNull(yyleng);
+"true"                    return processKWTrue(yyleng);
+"false"                   return processKWFalse(yyleng);
 
 ":"                       return processColon(yyleng);
 "->"                      return processLeftArrow(yyleng);

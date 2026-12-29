@@ -122,6 +122,16 @@ int Lexer::processKWNull(std::size_t step) noexcept {
     return yy::parser::token_type::KW_NULL;
 }
 
+int Lexer::processKWTrue(std::size_t step) noexcept {
+    nextCol(step);
+    return yy::parser::token_type::KW_TRUE;
+}
+
+int Lexer::processKWFalse(std::size_t step) noexcept {
+    nextCol(step);
+    return yy::parser::token_type::KW_FALSE;
+}
+
 int Lexer::processColon(std::size_t step) noexcept {
     nextCol(step);
     return yy::parser::token_type::COLON;
@@ -482,6 +492,18 @@ int Lexer::processKWNull(std::size_t step) {
     nextCol(step);
     print("KW_NULL");
     return yy::parser::token_type::KW_NULL;
+}
+
+int Lexer::processKWTrue(std::size_t step) {
+    nextCol(step);
+    print("KW_TRUE");
+    return yy::parser::token_type::KW_TRUE;
+}
+
+int Lexer::processKWFalse(std::size_t step) {
+    nextCol(step);
+    print("KW_FALSE");
+    return yy::parser::token_type::KW_FALSE;
 }
 
 int Lexer::processColon(std::size_t step) {

@@ -1,6 +1,6 @@
 ﻿build
 out
-docs/code
+**/docs/code
 .vs
 .vscode
 .cache

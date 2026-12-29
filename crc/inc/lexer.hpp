@@ -40,6 +40,8 @@ class Lexer final : public yyFlexLexer {
     int processKWFor(std::size_t step) noexcept;
     int processKWWhile(std::size_t step) noexcept;
     int processKWNull(std::size_t step) noexcept;
+    int processKWTrue(std::size_t step) noexcept;
+    int processKWFalse(std::size_t step) noexcept;
 
     int processColon(std::size_t step) noexcept;
     int processLeftArrow(std::size_t step) noexcept;
@@ -122,6 +124,8 @@ class Lexer final : public yyFlexLexer {
     int processKWFor(std::size_t step);
     int processKWWhile(std::size_t step);
     int processKWNull(std::size_t step);
+    int processKWTrue(std::size_t step);
+    int processKWFalse(std::size_t step);
 
     int processColon(std::size_t step);
     int processLeftArrow(std::size_t step);
